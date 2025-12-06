@@ -1,0 +1,300 @@
+/* ============================= */
+/* GLOBAL STYLES */
+/* ============================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: #f4f6f9;
+  color: #222;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* ============================= */
+/* WRAPPER LAYOUT */
+/* ============================= */
+.portfolio-wrapper {
+  min-height: 100vh;
+}
+
+/* ============================= */
+/* SIDEBAR */
+/* ============================= */
+.sidebar {
+  width: 280px;
+  background: #0d1b2a;
+  color: #fff;
+  position: fixed;
+  left: 0;
+  top: 0;
+  bottom: 0;
+}
+
+.profile-img img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #fff;
+}
+
+.name {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.tagline {
+  font-size: 13px;
+  color: #ccc;
+}
+
+.sidebar-nav .nav-link {
+  color: #ccc;
+  padding: 10px 15px;
+  border-radius: 8px;
+  margin-bottom: 6px;
+  transition: 0.3s;
+}
+
+.sidebar-nav .nav-link i {
+  margin-right: 8px;
+}
+
+.sidebar-nav .nav-link:hover,
+.sidebar-nav .nav-link.active {
+  background: #1b263b;
+  color: #fff;
+}
+
+/* ============================= */
+/* SOCIAL ICONS */
+/* ============================= */
+.socials {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.social-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #1b263b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  transition: 0.3s;
+}
+
+.social-icon:hover {
+  background: #0d6efd;
+}
+
+/* ============================= */
+/* MAIN CONTENT */
+/* ============================= */
+.content {
+  margin-left: 280px;
+}
+
+/* ============================= */
+/* SECTION DESIGN */
+/* ============================= */
+.section {
+  padding: 80px 0;
+}
+
+.section-title {
+  font-weight: 700;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+.section-title::after {
+  content: "";
+  width: 60px;
+  height: 4px;
+  background: #0d6efd;
+  position: absolute;
+  left: 0;
+  bottom: -10px;
+}
+
+/* ============================= */
+/* HERO SECTION */
+/* ============================= */
+.hero {
+  min-height: 100vh;
+  background: linear-gradient(to right, #0d1b2a, #1b263b);
+  color: #fff;
+}
+
+.hero h1 {
+  font-size: 42px;
+  font-weight: 700;
+}
+
+.hero .accent {
+  color: #0d6efd;
+}
+
+.hero-profile-img {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+}
+
+/* ============================= */
+/* ABOUT */
+/* ============================= */
+.profile-small {
+  width: 160px;
+}
+
+/* ============================= */
+/* SKILLS */
+/* ============================= */
+.skill-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.progress-bar {
+  background: #0d6efd;
+}
+
+/* ============================= */
+/* PROJECTS */
+/* ============================= */
+.project-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+  transition: 0.3s;
+  display: flex;
+  flex-direction: column;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+}
+
+/* ============================= */
+/* EDUCATION */
+/* ============================= */
+.edu-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 10px 18px rgba(0,0,0,0.08);
+}
+
+/* ============================= */
+/* CERTIFICATES */
+/* ============================= */
+.cert-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 10px 18px rgba(0,0,0,0.08);
+}
+
+/* ============================= */
+/* EXPERIENCE */
+/* ============================= */
+.timeline {
+  border-left: 3px solid #0d6efd;
+  padding-left: 20px;
+}
+
+.timeline-item {
+  margin-bottom: 25px;
+}
+
+.timeline-item h6 {
+  font-weight: 600;
+}
+
+/* ============================= */
+/* CONTACT */
+/* ============================= */
+.contact-form {
+  background: #fff;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 10px 18px rgba(0,0,0,0.08);
+}
+
+/* ============================= */
+/* FOOTER */
+/* ============================= */
+.footer {
+  background: #0d1b2a;
+  color: #fff;
+}
+
+/* ============================= */
+/* RESPONSIVE */
+/* ============================= */
+@media (max-width: 992px) {
+  .sidebar {
+    position: relative;
+    width: 100%;
+  }
+
+  .content {
+    margin-left: 0;
+  }
+
+  .hero-profile-img {
+    width: 180px;
+    height: 180px;
+  }
+
+}
+
+
+/* ============================= */
+/* HOVER BACKGROUND FOR EDUCATION, PROJECTS & CERTIFICATES */
+/* ============================= */
+
+.edu-card,
+.project-card,
+.cert-card {
+  transition: all 0.3s ease;
+}
+
+/* When you hover */
+.edu-card:hover,
+.project-card:hover,
+.cert-card:hover {
+  background: linear-gradient(135deg, #0d6efd, #3fe0c3);  /* blue + teal */
+  color: #ffffff;
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+/* Make text inside also turn white on hover */
+.edu-card:hover h5,
+.edu-card:hover p,
+.project-card:hover h5,
+.project-card:hover p,
+.cert-card:hover h5,
+.cert-card:hover p {
+  color: #ffffff;
+}
+
+/* Buttons inside project card on hover */
+.project-card:hover .btn {
+  background: #ffffff;
+  color: #0d6efd;
+}
